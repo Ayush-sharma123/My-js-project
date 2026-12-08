@@ -1,0 +1,118 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: rgb(252, 248, 248);
+}
+
+h1 {
+  text-align: center;
+}
+
+.container {
+  height: -moz-fit-content;
+  height: fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 15px;
+  margin-top: 20px;
+}
+.container .box {
+  height: auto;
+  width: -moz-fit-content;
+  width: fit-content;
+  background-color: rgb(246, 233, 233);
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+.container .box button {
+  width: 70px;
+  height: 48px;
+  background-color: black;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+.container .option {
+  width: 150%;
+  padding: 10px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container .option button {
+  height: 30px;
+  width: 80px;
+  font-weight: 800;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: gray;
+}
+
+@media (max-width: 550px) {
+  html,
+  body {
+    padding: 10px;
+  }
+  h1 {
+    margin-top: 10px;
+    font-weight: 400;
+    font-size: 1.3rem;
+  }
+  .container {
+    height: auto;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .container .box {
+    height: -moz-fit-content;
+    height: fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    background-color: rgb(246, 233, 233);
+    display: grid;
+    gap: 2px;
+  }
+  .container .box button {
+    width: 70px;
+    height: 48px;
+    background-color: black;
+    border: none;
+    color: white;
+  }
+  .option {
+    width: 10%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .option button {
+    margin-top: 50px;
+    height: 30px;
+    width: 80px;
+    font-weight: 800;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: gray;
+  }
+  .option #clear {
+    order: 2;
+  }
+}/*# sourceMappingURL=tic.css.map */
